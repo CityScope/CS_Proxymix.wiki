@@ -14,8 +14,7 @@ So far we have the following requirement, a dxf should specify at least
 - "Supermarket"::#darkgreen
 - "Storage"::#brown, 
 - "Furnitures"::#maroon- 
-- "Toilets"::#purple, 
-- "Toilets_Details"::#magenta, 
+- "Toilets"::#purple,  
 - "Walls"::#gray, 
 - "Doors"::#lightgray,
 - "Stairs"::#white,"Path"::#red];
