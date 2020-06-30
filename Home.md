@@ -8,11 +8,12 @@ A compatible dxf should specify at least
 - "Walls";"Entrance";"Offices";"Supermarket";"Meeting rooms";"Coffee";"Storage";"Furniture";"Toilets";"Elevators";"Stairs";"Doors";"Chair";
 
 Ones the dxf is ready please place it in
-````includes/MY_NEW_SITE/building.dxf```` 
+````includes/MY_NEW_SITE/building.dxf````  
+*Depending on your version of AutoCad it might work or not, we recommend to save it in a version lower than 2018.* 
 
 # DXF Validation 
 1. Open ```` models/ToolKit/DXF_Validator.gaml````
-2. Add your dataset in the useCase at the end of the ````ValidatedDXF```` experiment (both in the among list and in the Current one)
+2. Add your dataset in the useCase at the end of the ````ValidatedDXF```` experiment (also in the among list)
 `````
 experiment ValidatedDXF type: gui
 {   
