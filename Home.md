@@ -7,7 +7,11 @@ To be compatible with the ABM framework, the **DXF file import** needs to respec
 Each element of the dxf file describes physical space that have a different function in a separated layer. 
 
 A compatible dxf should specify at least
-- "Walls";"Entrance";"Offices";"Supermarket";"Meeting rooms";"Coffee";"Storage";"Furniture";"Toilets";"Elevators";"Stairs";"Doors";"Chair";
+- "Walls";"Entrance";"Offices" or "Meeting rooms";
+
+Optional layer can be 
+- "Supermarket";"Coffee";"Storage";"Furniture";"Toilets";"Elevators";"Stairs";"Doors";"Chair";
+
 
 Ones the dxf is ready please place it in
 ````includes/MY_NEW_SITE/building.dxf````  
