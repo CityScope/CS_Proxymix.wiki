@@ -20,7 +20,7 @@ A compatible dxf should specify at least
 - "Chair";
 
 Ones the dxf is ready please place it in
-includes/MY_NEW_SITE/building.dxf 
+````includes/MY_NEW_SITE/building.dxf```` 
 
 # DXF Validation 
 1. Open ```` models/ToolKit/DXF_Validator.gaml````
