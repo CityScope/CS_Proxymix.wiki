@@ -24,15 +24,15 @@ Ones the dxf is ready please place it in
 
 # DXF Validation 
 1. Open ```` models/ToolKit/DXF_Validator.gaml````
-2. Add your dataset in the useCase (both in the among list and in the Current one)
+2. Add your dataset in the useCase at the end of the ````ValidatedDXF```` experiment (both in the among list and in the Current one)
 `````
 experiment ValidatedDXF type: gui
 {   
-parameter 'fileName:' var: useCase category: 'file' <- "MY_NEW_SITE" among: ["MY_NEW_SITE","CUCS","Factory","MediaLab","CityScience","Hotel-Dieu","ENSAL","Learning_Center","SanSebastian"];
-	output
-	{	
-        ....
-	}
+parameter 'fileName:' var: useCase category: 'file' <- "MY_NEW_SITE" among: ["MY_NEW_SITE","MediaLab",...];
+  output
+  {	
+  ....
+  }
 }
 `````
 3. Run the ValidatedDXF that will validate and clean the unsed layer and then display the dxf in GAMA
