@@ -4,13 +4,15 @@ You don't need to write any line of code to be able to run the model (though you
 
 To be compatible with the ABM framework, the **DXF file import** needs to respect some specifications.
 
-Each element of the dxf file describes physical space that have a different function in a separated layer. 
+Each element (closed polylines) of the dxf file describes physical space that have a different function in a separated layer. 
 
 A compatible dxf should specify at least
 - "Walls";"Entrance";"Offices" or "Meeting rooms";
 
 Optional layer can be 
 - "Supermarket";"Coffee";"Storage";"Furniture";"Toilets";"Elevators";"Stairs";"Doors";"Chair";
+
+Make sure that units are in cm;
 
 
 Ones the dxf is ready please place it in
