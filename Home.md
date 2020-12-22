@@ -1,23 +1,19 @@
 You don't need to write any line of code to be able to run the model (though your contribution is always welcome), here are the 3 mandatory steps in order to run the ABM Proxymix on your specific sites. If one of the 3 following step doesn't work please report an issue [here](https://github.com/CityScope/CS_Proxymix/issues) 
 
-# DXF Input Production:
+# DXF Production
 
-To be compatible with the ABM framework, the **DXF file import** needs to respect some specifications.
+To be compatible with the ABM framework, the **DXF file import** needs to respect the following items
 
-Each element (closed polylines) of the dxf file describes physical space that have a different function in a separated layer. 
+1. The name of the file should be **building.dxf**
 
-A compatible dxf should specify at least
-- "Walls";"Entrance";"Offices" or "Meeting rooms";
+2. A compatible dxf should specify at least the 4 following layers as closed polylines: "**Walls**";"**Entrance**";"**Offices**" or "**Meeting rooms**";
 
-Optional layer can be 
-- "Supermarket";"Coffee";"Storage";"Furniture";"Toilets";"Elevators";"Stairs";"Doors";"Chair";
+3. Make sure that units are in **cm**;
 
-Make sure that units are in cm;
-
-
-Ones the dxf is ready please place it in
-````includes/MY_NEW_SITE/building.dxf````  
-*Depending on your version of AutoCad it might work or not, we recommend to save it in a version lower than 2018.* 
+4. Ones the dxf is ready please place it in
+````includes/MY_NEW_SITE/building.dxf```` 
+ 
+*Note: Depending on your version of AutoCad it might work or not (the layer name might be store with Capital letter), we recommend to save it in a version lower than 2018.* 
 
 # DXF Validation 
 1. Open ```` models/ToolKit/DXF_Validator.gaml````
