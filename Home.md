@@ -2,7 +2,7 @@ You don't need to write any line of code to be able to run the model (though you
 
 # 1.DXF Production
 
-To be compatible with the ABM framework, the **DXF file import** needs to respect the following items
+To be compatible with the ABM framework, ones needs to create a dxf file of the site that needs to respect the following items
 
 1. Create the file ````includes/MY_NEW_SITE/building.dxf```` where MY_NEW_SITE is the name of your site (e.g MediaLab, UDG, Andorra, etc)
 
