@@ -9,6 +9,7 @@ To be compatible with the ABM framework, the **DXF file import** needs to respec
 2. A compatible dxf should specify at least the 4 following layers as closed polylines: "**Walls**";"**Entrance**";"**Offices**" or "**Meeting rooms**";
 
 3. Make sure that units are in **cm**;
+
 *Note: Depending on your version of AutoCad it might work or not (the layer name might be store with Capital letter), we recommend to save it in a version lower than 2018.* 
 
 # 2. DXF Validation 
