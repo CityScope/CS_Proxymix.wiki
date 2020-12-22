@@ -17,7 +17,7 @@ To be compatible with the ABM framework, the **DXF file import** needs to respec
 
 # 2. DXF Validation 
 1. Open ```` models/ToolKit/DXF_Validator.gaml````
-2. Specify your dataset in the ````useCase```` at the end of the ````ValidatedDXF```` experiment (also in the among list)
+2. Specify your dataset in the ````useCase```` in the ````ValidatedDXF```` experiment
 `````
 experiment ValidatedDXF type: gui
 {   
