@@ -1,6 +1,6 @@
 You don't need to write any line of code to be able to run the model (though your contribution is always welcome), here are the 3 mandatory steps in order to run the ABM Proxymix on your specific sites. If one of the 3 following step doesn't work please report an issue [here](https://github.com/CityScope/CS_Proxymix/issues) 
 
-# DXF Production
+# 1.DXF Production
 
 To be compatible with the ABM framework, the **DXF file import** needs to respect the following items
 
@@ -15,7 +15,7 @@ To be compatible with the ABM framework, the **DXF file import** needs to respec
  
 *Note: Depending on your version of AutoCad it might work or not (the layer name might be store with Capital letter), we recommend to save it in a version lower than 2018.* 
 
-# DXF Validation 
+# 2. DXF Validation 
 1. Open ```` models/ToolKit/DXF_Validator.gaml````
 2. Add your dataset in the useCase at the end of the ````ValidatedDXF```` experiment (also in the among list)
 `````
@@ -33,7 +33,7 @@ parameter 'fileName:' var: useCase category: 'file' <- "MY_NEW_SITE";
 5. Press ````Ok````
 6. The dxf file is finally displayed in a ```map```window 
 
-# ABM Validation.
+# 3. ABM Validation.
 Ones your dxf file is ready its now time to run the ABM model. 
 ## Generate pedestrian path
 1. Open ````generate_pedestrian_network.gaml````
