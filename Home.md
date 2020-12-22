@@ -4,15 +4,11 @@ You don't need to write any line of code to be able to run the model (though you
 
 To be compatible with the ABM framework, the **DXF file import** needs to respect the following items
 
-1. The name of the file should be **building.dxf**
+1. Create the file ````includes/MY_NEW_SITE/building.dxf```` where MY_NEW_SITE is the name of your site (e.g MediaLab, UDG, Andorra, etc)
 
 2. A compatible dxf should specify at least the 4 following layers as closed polylines: "**Walls**";"**Entrance**";"**Offices**" or "**Meeting rooms**";
 
 3. Make sure that units are in **cm**;
-
-4. Ones the dxf is ready please place it in
-````includes/MY_NEW_SITE/building.dxf```` 
- 
 *Note: Depending on your version of AutoCad it might work or not (the layer name might be store with Capital letter), we recommend to save it in a version lower than 2018.* 
 
 # 2. DXF Validation 
