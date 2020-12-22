@@ -25,7 +25,7 @@ Ones the dxf is ready please place it in
 `````
 experiment ValidatedDXF type: gui
 {   
-parameter 'fileName:' var: useCase category: 'file' <- "MY_NEW_SITE" among: ["MY_NEW_SITE","MediaLab",...];
+parameter 'fileName:' var: useCase category: 'file' <- "MY_NEW_SITE";
   output
   {	
   ....
